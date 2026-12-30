@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="How Pensive remembers: four kinds of memory in one store, scoped to each person, searched by meaning, and tidied nightly — without ever deleting anything.">
+    <meta name="keywords" content="Pensive, agentic memory, semantic memory, episodic memory, procedural memory, taxonomic memory, MongoDB, VoyageAI, AI memory">
+    <meta name="author" content="Full Aware">
+
+    <title>FullAware.ai - Your AI. Your data.</title>
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicons/favicon-16x16.png">
+    <link rel="manifest" href="favicons/site.webmanifest">
+    <link rel="shortcut icon" href="favicons/favicon.ico">
+    <meta name="msapplication-TileColor" content="#1a1f2e">
+    <meta name="msapplication-config" href="favicons/browserconfig.xml">
+    <meta name="theme-color" content="#00b4d8">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="FullAware.ai - Your AI. Your data.">
+    <meta property="og:description" content="Four kinds of memory, one store, scoped to each person — searched by meaning and tidied nightly, never deleted.">
+    <meta property="og:image" content="fullaware.png">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Theme Toggle -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+    </button>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <header class="hero-minimal page-hero">
+            <div class="hero-bg"></div>
+            <div class="brand">
+                <div class="brand-logo">
+                    <img src="fullaware.png" alt="Full Aware - AI Brain Circuit Logo">
+                </div>
+                <p class="purpose-eyebrow">The Memory System</p>
+                <h1 class="brand-name">How Pensive remembers</h1>
+                <p class="brand-tagline">Your AI. Your data.</p>
+            </div>
+        </header>
+
+        <section class="article-section" aria-labelledby="intro-heading">
+            <h2 class="purpose-heading" id="intro-heading">Memory that stays yours.</h2>
+            <div class="article-prose">
+                <p>
+                    <strong>Pensive is the open-source Agentic Memory system developed by FullAware.ai</strong>
+                    — an AI assistant that runs around the clock and actually remembers you.
+                </p>
+                <p>
+                    Everything it knows — the facts about you, the things you talked about, the way you
+                    like things done — lives in <strong>one memory store</strong>, built on MongoDB.
+                    Every memory belongs to exactly one person, so one assistant can serve many people
+                    without anyone ever seeing anyone else's memories.
+                </p>
+                <p>
+                    The more you talk to your agent, the better it gets at helping you. That only works
+                    if the memories are kept carefully: saved once, recalled by meaning rather than by
+                    keyword, and tidied over time instead of piling up. Here is how that works.
+                </p>
+            </div>
+        </section>
+
+        <section class="article-section" aria-labelledby="types-heading">
+            <p class="purpose-eyebrow">One Memory, Four Kinds</p>
+            <h2 class="purpose-heading" id="types-heading">How we define memories</h2>
+            <p class="purpose-lead">
+                Leveraging <a href="https://www.mongodb.com/docs/agentengine/add-features/memory-types/?client=python#long-term-memory-types" target="_blank" rel="noopener noreferrer">these long-term memory types</a>
+                and <a href="https://www.mongodb.com/docs/voyageai/models/" target="_blank" rel="noopener noreferrer">MongoDB VoyageAI leading embedding models</a>,
+                Pensive keeps four kinds of memory side by side — each one a different way of knowing you.
+            </p>
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="service-number">01</div>
+                    <h3 class="service-title">Semantic memory</h3>
+                    <p class="service-description">
+                        Labeled facts about you — preferences, your home airport, what matters.
+                        The things your agent knows to be true.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-number">02</div>
+                    <h3 class="service-title">Episodic memory</h3>
+                    <p class="service-description">
+                        Past interactions and conversations, kept as discrete episodes — what happened,
+                        what was decided, and what came of it.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-number">03</div>
+                    <h3 class="service-title">Procedural memory</h3>
+                    <p class="service-description">
+                        Reusable, step-by-step instructions and workflows — how your agent should do
+                        the things you ask it to do, every time.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-number">04</div>
+                    <h3 class="service-title">Taxonomic memory</h3>
+                    <p class="service-description">
+                        Domain terms and their definitions — the shared language your agent uses to
+                        understand the world you work in.
+                    </p>
+                </article>
+            </div>
+            <div class="article-prose">
+                <p>
+                    Each memory is stored with a <strong>meaning fingerprint</strong> — an embedding that
+                    captures what the memory is <em>about</em>, not just the words it uses. That is what
+                    lets Pensive find “the trip we planned for March” even when you ask about it in
+                    completely different words.
+                </p>
+            </div>
+        </section>
+
+        <section class="article-section" aria-labelledby="yours-heading">
+            <p class="purpose-eyebrow">Your Memory, and Only Your Memory</p>
+            <h2 class="purpose-heading" id="yours-heading">One assistant, a separate mind for each person.</h2>
+            <div class="article-prose">
+                <p>
+                    Every conversation starts with a personal key. That key — and only that key —
+                    decides whose memories Pensive may look at. There is no anonymous access, and a
+                    person's key can never act as someone else.
+                </p>
+                <ul>
+                    <li><strong>Your memories stay yours.</strong> Recall is limited to your own memories before the search even begins — not filtered afterwards.</li>
+                    <li><strong>Shared knowledge is explicit.</strong> A few general facts and learned rules can be shared across people, but only when they are marked as shared.</li>
+                    <li><strong>Different people, different abilities.</strong> An administrator can do more than a regular member — read files, run tasks, manage other people. Members get the tools they need and nothing more.</li>
+                </ul>
+                <p>
+                    The same separation applies to the conversation itself: each person has their own
+                    recent-conversation window, so the last thing one person said can never leak into
+                    another person's reply.
+                </p>
+            </div>
+        </section>
+
+        <section class="article-section" aria-labelledby="saving-heading">
+            <p class="purpose-eyebrow">Saving a Memory</p>
+            <h2 class="purpose-heading" id="saving-heading">Every memory passes one careful check.</h2>
+            <div class="article-prose">
+                <p>
+                    After each reply, Pensive quietly saves what happened and picks out any new facts
+                    worth keeping — without slowing down your conversation. Before anything is stored,
+                    it asks one question: <strong>do I already know this?</strong>
+                </p>
+            </div>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr><th>Decision</th><th>What it means</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>New</strong></td><td>Nothing similar exists yet — save it.</td></tr>
+                        <tr><td><strong>Duplicate</strong></td><td>The same thing is already saved — keep the original, write nothing new.</td></tr>
+                        <tr><td><strong>Confirmed</strong></td><td>The same fact, said again — strengthen it instead of duplicating it.</td></tr>
+                        <tr><td><strong>Replaces</strong></td><td>The same fact, but the answer changed — save the new version and keep the old one in history.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="article-prose">
+                <p>
+                    Nothing is ever deleted. When a fact changes, the old version stays in the record,
+                    linked to its replacement — so Pensive can answer “what did we believe in
+                    September?” as accurately as “what do we believe now?”. And if the check itself
+                    ever fails, the memory is saved anyway: a guard that loses memories is worse than
+                    one that occasionally allows a duplicate.
+                </p>
+            </div>
+        </section>
+
+        <section class="article-section" aria-labelledby="recalling-heading">
+            <p class="purpose-eyebrow">Recalling a Memory</p>
+            <h2 class="purpose-heading" id="recalling-heading">Found by meaning, kept to the essentials.</h2>
+            <div class="article-prose">
+                <p>
+                    When you ask something, Pensive searches your memories by <strong>meaning</strong>,
+                    not by matching words. It brings back only the most relevant few — the strongest
+                    facts, the most recent conversations — together with your last few messages, and
+                    builds the prompt from exactly that. The prompt stays small and focused, which
+                    makes answers faster and keeps your private details out of places they don't belong.
+                </p>
+                <p>
+                    Learned rules — the habits Pensive picks up about how you like things done — sit
+                    above the general instructions, so what Pensive has learned from <em>you</em>
+                    always wins over generic defaults.
+                </p>
+            </div>
+        </section>
+
+        <section class="article-section" aria-labelledby="tidy-heading">
+            <p class="purpose-eyebrow">The Nightly Tidy-Up</p>
+            <h2 class="purpose-heading" id="tidy-heading">Summarised, never erased.</h2>
+            <div class="article-prose">
+                <p>
+                    Hundreds of two-word exchanges (“ok”, “thanks”, “yes”) would bury the memories that
+                    matter. So, on a schedule, Pensive reviews recent conversations, groups related
+                    chats together, and writes a short summary for each group. The originals are filed
+                    away — marked as summarised and linked to the summary — but never deleted, and a
+                    summary is never summarised again. If the summariser is unavailable, the originals
+                    simply wait for the next run.
+                </p>
+            </div>
+            <div class="diagram-wrap">
+                <pre class="mermaid">flowchart TD
+  job["Nightly review"] --> load["Gather recent conversations<br/>(last two weeks, not yet tidied)"]
+  load --> triage["Group related chats by meaning"]
+  triage --> trivial["Small talk and one-word replies"]
+  triage --> clusters["Related conversations"]
+  triage --> solo["One-off memories — left as they are"]
+  clusters -->|"largest groups first"| sum["Write a short summary<br/>of each group"]
+  sum --> write["Save the summary as a memory"]
+  write --> arch["File the originals away<br/>(kept, marked as summarised — never deleted)"]
+  sum -->|"summariser unavailable"| retry["Keep the originals<br/>and try again next time"]
+  sum -->|"nothing worth keeping"| arch2["File away without a summary"]
+  trivial --> arch
+  arch --> report["Report: what was scanned,<br/>summarised and filed away"]
+
+  style write fill:#9ed6ac,stroke:#333,color:#000
+  style arch fill:#f5d76e,stroke:#333,color:#000
+  style report fill:#9ec8d6,stroke:#333,color:#000</pre>
+                <p class="diagram-caption">Figure 1 — The nightly tidy-up: group, summarise, file away. Nothing is deleted.</p>
+            </div>
+        </section>
+
+        <section class="article-section" aria-labelledby="fits-heading">
+            <p class="purpose-eyebrow">How It All Fits Together</p>
+            <h2 class="purpose-heading" id="fits-heading">From your message to a remembered answer.</h2>
+            <div class="article-prose">
+                <p>
+                    You reach Pensive by chat, by web tools, or through other AI tools. Pensive checks
+                    who you are, gathers your memories, and hands the AI model a prompt built around
+                    you. The model answers — using tools and helpers when it needs to — and, quietly,
+                    in the background, what happened is saved for next time.
+                </p>
+            </div>
+            <div class="diagram-wrap">
+                <pre class="mermaid">flowchart TD
+  subgraph Clients["How you reach Pensive"]
+    chat["Chat"]
+    web["Web and API tools"]
+    other["Other AI tools"]
+  end
+
+  chat --> auth["Check who you are"]
+  web --> auth
+  other --> auth
+
+  subgraph Pensive["Pensive"]
+    auth --> build["Gather your memories<br/>and build the prompt"]
+    build --> model["AI model"]
+    model <--> tools["Tools and helpers<br/>(files, web, other agents)"]
+    tools --> answer["Answer"]
+  end
+
+  build -.-> store[("Your memory store<br/>four kinds of memory,<br/>one place")]
+  model -.->|"after each reply"| save["Save what happened<br/>and learn new facts"]
+  save --> gate{"Already known?"}
+  gate -->|"new or changed"| store
+  gate -->|"duplicate or confirmed"| store
+  tidy["Nightly tidy-up"] -.-> store
+  answer --> you["Back to you"]
+
+  style store fill:#9ed6ac,stroke:#333,color:#000
+  style save fill:#f5d76e,stroke:#333,color:#000
+  style gate fill:#f5d76e,stroke:#333,color:#000
+  style tidy fill:#f5d76e,stroke:#333,color:#000</pre>
+                <p class="diagram-caption">Figure 2 — The full loop: ask, recall, answer, remember.</p>
+            </div>
+        </section>
+
+        <section class="article-section" aria-labelledby="two-heading">
+            <p class="purpose-eyebrow">Family &amp; Team Agents</p>
+            <h2 class="purpose-heading" id="two-heading">One assistant for the whole family — or the whole team.</h2>
+            <div class="article-prose">
+                <p>
+                    Pensive runs as a single assistant for everyone in the house — or everyone on the
+                    team — but each person carries their own recent conversation and their own memories.
+                    A parent's preferences never leak into a child's answers, and one teammate's
+                    project context never shows up in another's. When Maya asks “what did I just say?”,
+                    Pensive looks only at Maya's window and Maya's memories. When Leo asks the same
+                    question a moment later, he gets his own answer, built only from his words.
+                </p>
+                <p>
+                    Shared knowledge is the exception, and it is explicit: household facts like
+                    “we're vegetarian on Tuesdays” or team facts like “the deploy window is Fridays”
+                    are marked as shared, so everyone benefits — while everything personal stays
+                    personal.
+                </p>
+            </div>
+            <div class="diagram-wrap">
+                <pre class="mermaid">sequenceDiagram
+    participant A as Maya (parent)
+    participant B as Leo (teen)
+    participant P as Pensive
+    participant W as Recent conversation
+    participant M as AI model
+
+    Note over P: One assistant, shared by the family
+    Note over W: A separate recent window for each person
+
+    A->>P: What did I just say? (signed in as Maya)
+    P->>W: Maya's last few messages
+    W-->>P: Only Maya's turns
+    P->>M: Maya's memories + Maya's recent messages
+    M-->>A: An answer built from Maya's words
+
+    B->>P: What did I just say? (signed in as Leo)
+    P->>W: Leo's last few messages
+    W-->>P: Only Leo's turns
+    P->>M: Leo's memories + Leo's recent messages
+    M-->>B: An answer built from Leo's words</pre>
+                <p class="diagram-caption">Figure 3 — Identity comes from the personal key, and every read is scoped to the speaker.</p>
+            </div>
+        </section>
+
+        <section class="article-section" aria-labelledby="learns-heading">
+            <p class="purpose-eyebrow">Rules It Learns</p>
+            <h2 class="purpose-heading" id="learns-heading">It learns how you like things done.</h2>
+            <div class="article-prose">
+                <p>
+                    Some memories are not facts but <strong>rules</strong>: “keep replies short”,
+                    “always check before deleting”, “use this format for reports”. Pensive learns these
+                    from real conversations and stores them as procedural memories, so they are
+                    searchable, durable, and applied every time — not just remembered vaguely.
+                </p>
+                <p>
+                    Finally, Pensive keeps a plain record of what it does — when it ran, how long it
+                    took, which tools it used — without storing the contents of your conversations.
+                    Even refused requests leave a trace, so an attempt to get in without permission is
+                    visible. The record never contains anyone's key.
+                </p>
+                <p>
+                    <a class="text-link" href="index.html">&larr; Back to Full Aware</a>
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-minimal">
+        <div class="footer-content">
+            <p>&copy; 2026 Full Aware</p>
+            <p>Created by Pensive &mdash; MongoDB powered AI agent</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+    <script>
+    (function () {
+        'use strict';
+
+        var sources = [];
+        document.querySelectorAll('.mermaid').forEach(function (el) {
+            sources.push(el.textContent.trim());
+            el.textContent = '';
+        });
+
+        function renderAll() {
+            if (!window.mermaid) {
+                // CDN unavailable: restore the diagram source as readable text.
+                document.querySelectorAll('.mermaid').forEach(function (el, i) {
+                    el.textContent = sources[i];
+                });
+                return;
+            }
+            var dark = document.documentElement.getAttribute('data-theme') === 'dark';
+            window.mermaid.initialize({
+                startOnLoad: false,
+                theme: dark ? 'dark' : 'base',
+                securityLevel: 'loose',
+                flowchart: { useMaxWidth: true, htmlLabels: true }
+            });
+            document.querySelectorAll('.mermaid').forEach(function (el, i) {
+                window.mermaid.render('mmd-' + i + '-' + Date.now(), sources[i])
+                    .then(function (out) { el.innerHTML = out.svg; })
+                    .catch(function () { el.textContent = sources[i]; });
+            });
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', renderAll);
+        } else {
+            renderAll();
+        }
+
+        // Re-render diagrams when the theme toggles.
+        var timer = null;
+        new MutationObserver(function () {
+            clearTimeout(timer);
+            timer = setTimeout(renderAll, 50);
+        }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+    })();
+    </script>
+</body>
+</html>
