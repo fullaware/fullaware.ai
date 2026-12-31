@@ -243,9 +243,9 @@
   trivial --> arch
   arch --> report["Report: what was scanned,<br/>summarised and filed away"]
 
-  style write fill:#9ed6ac,stroke:#333,color:#000
-  style arch fill:#f5d76e,stroke:#333,color:#000
-  style report fill:#9ec8d6,stroke:#333,color:#000</pre>
+  style write fill:#15803d,stroke:#14532d,color:#fff
+  style arch fill:#b45309,stroke:#92400e,color:#fff
+  style report fill:#0369a1,stroke:#0c4a6e,color:#fff</pre>
                 <p class="diagram-caption">Figure 1 — The nightly tidy-up: group, summarise, file away. Nothing is deleted.</p>
             </div>
         </section>
@@ -288,10 +288,10 @@
   tidy["Nightly tidy-up"] -.-> store
   answer --> you["Back to you"]
 
-  style store fill:#9ed6ac,stroke:#333,color:#000
-  style save fill:#f5d76e,stroke:#333,color:#000
-  style gate fill:#f5d76e,stroke:#333,color:#000
-  style tidy fill:#f5d76e,stroke:#333,color:#000</pre>
+  style store fill:#15803d,stroke:#14532d,color:#fff
+  style save fill:#b45309,stroke:#92400e,color:#fff
+  style gate fill:#b45309,stroke:#92400e,color:#fff
+  style tidy fill:#b45309,stroke:#92400e,color:#fff</pre>
                 <p class="diagram-caption">Figure 2 — The full loop: ask, recall, answer, remember.</p>
             </div>
         </section>
@@ -434,7 +434,37 @@
                 startOnLoad: false,
                 theme: dark ? 'dark' : 'base',
                 securityLevel: 'loose',
-                flowchart: { useMaxWidth: true, htmlLabels: true }
+                flowchart: { useMaxWidth: true, htmlLabels: true },
+                themeVariables: dark ? undefined : {
+                    background: '#ffffff',
+                    primaryColor: '#bfdbfe',
+                    primaryBorderColor: '#1d4ed8',
+                    primaryTextColor: '#0f172a',
+                    secondaryColor: '#fef3c7',
+                    tertiaryColor: '#dcfce7',
+                    mainBkg: '#dbeafe',
+                    nodeBorder: '#0369a1',
+                    clusterBkg: '#f1f5f9',
+                    clusterBorder: '#64748b',
+                    lineColor: '#1d4ed8',
+                    edgeLabelBackground: '#ffffff',
+                    actorBkg: '#dbeafe',
+                    actorBorder: '#1d4ed8',
+                    actorTextColor: '#0f172a',
+                    signalColor: '#0f172a',
+                    signalTextColor: '#0f172a',
+                    labelBoxBkg: '#bfdbfe',
+                    labelBoxBorder: '#1d4ed8',
+                    labelTextColor: '#0f172a',
+                    loopTextColor: '#0f172a',
+                    noteBkgColor: '#fef3c7',
+                    noteBorderColor: '#b45309',
+                    noteTextColor: '#0f172a',
+                    activationBkgColor: '#bfdbfe',
+                    activationBorderColor: '#1d4ed8',
+                    sequenceNumberColor: '#ffffff',
+                    sequenceNumberBg: '#1d4ed8'
+                }
             });
             document.querySelectorAll('.mermaid').forEach(function (el, i) {
                 window.mermaid.render('mmd-' + i + '-' + Date.now(), sources[i])
