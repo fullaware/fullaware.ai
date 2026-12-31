@@ -341,6 +341,43 @@
             </div>
         </section>
 
+        <section class="article-section" aria-labelledby="agents-heading">
+            <p class="purpose-eyebrow">Agents That Talk to Agents</p>
+            <h2 class="purpose-heading" id="agents-heading">Your agent can ask another agent — and learn from the answer.</h2>
+            <div class="article-prose">
+                <p>
+                    Pensive instances talk to each other directly. Your home agent can ask your work
+                    agent a question, and the work agent answers from what it knows — no copy-paste,
+                    no human relay. When one agent learns something worth keeping, it can share it,
+                    and the other agent picks it up. Your agents get smarter from each other's work,
+                    not just from your conversations.
+                </p>
+                <p>
+                    The boundary still holds. Only knowledge marked <strong>shared</strong> crosses
+                    over — personal memories, your conversations, your family's details never leave
+                    the instance they belong to. An agent can read outside sources and bring back
+                    what it finds, but your data is never used by others to train or improve a model.
+                    And every exchange between agents is logged, so you can always ask what your
+                    agents have said to each other.
+                </p>
+            </div>
+            <div class="diagram-wrap">
+                <pre class="mermaid">sequenceDiagram
+    participant Y as You
+    participant H as Home Pensive
+    participant W as Work Pensive
+    participant M as AI model
+
+    Y->>H: What did the team decide about the launch?
+    H->>W: Ask the work agent (marked request)
+    W->>M: Answer from shared knowledge only
+    M-->>W: The answer
+    W-->>H: Reply — one answer, then quiet
+    H-->>Y: The answer, with what the work agent shared</pre>
+                <p class="diagram-caption">Figure 4 — Agents ask, answer, and share only what is marked shared.</p>
+            </div>
+        </section>
+
         <section class="article-section" aria-labelledby="learns-heading">
             <p class="purpose-eyebrow">Rules It Learns</p>
             <h2 class="purpose-heading" id="learns-heading">It learns how you like things done.</h2>
