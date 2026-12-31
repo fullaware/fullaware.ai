@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="How Pensive remembers: four kinds of memory in one store, scoped to each person, encrypted under their own post-quantum key, with contracts anchored to a distributed ledger — searched by meaning and tidied nightly, without ever deleting anything.">
+    <meta name="description" content="How Pensive remembers: four kinds of memory in one store, scoped to each person and encrypted under their own post-quantum key — searched by meaning and tidied nightly, without ever deleting anything.">
     <meta name="keywords" content="Pensive, agentic memory, semantic memory, episodic memory, procedural memory, taxonomic memory, MongoDB, VoyageAI, AI memory, post-quantum cryptography, ML-KEM, ML-DSA, distributed ledger">
     <meta name="author" content="Full Aware">
 
@@ -21,7 +21,7 @@
 
     <!-- Open Graph -->
     <meta property="og:title" content="FullAware.ai - Your AI. Your data.">
-    <meta property="og:description" content="Four kinds of memory, one store, scoped to each person — encrypted under their own post-quantum key, anchored to a distributed ledger, searched by meaning and tidied nightly, never deleted.">
+    <meta property="og:description" content="Four kinds of memory, one store, scoped to each person — encrypted under their own post-quantum key, searched by meaning and tidied nightly, never deleted.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="logo-light.png">
 
@@ -77,8 +77,7 @@
                     Every memory belongs to exactly one person, so one assistant can serve many people
                     without anyone ever seeing anyone else's memories. Each person's memories are
                     encrypted under their own post-quantum key — ML-KEM-768 for encryption, ML-DSA for
-                    signing (NIST FIPS 203/204) — and the contract that governs them is anchored to a
-                    distributed ledger, so it can be verified rather than taken on trust.
+                    signing (NIST FIPS 203/204).
                 </p>
                 <p>
                     The more you talk to your agent, the better it gets at helping you. That only works
@@ -151,14 +150,11 @@
                     Every conversation starts with a personal post-quantum key. That key — and only that
                     key — decides whose memories Pensive may look at, and every memory is encrypted
                     under it and signed with it. There is no anonymous access, and a person's key can
-                    never act as someone else. The contract behind it — what may be remembered, what
-                    may be shared, and with whom — is recorded on a distributed ledger, so the terms
-                    are checkable, not just promised.
+                    never act as someone else.
                 </p>
                 <ul>
                     <li><strong>Your memories stay yours.</strong> Recall is limited to your own memories before the search even begins — not filtered afterwards.</li>
                     <li><strong>Shared knowledge is explicit.</strong> A few general facts and learned rules can be shared across people, but only when they are marked as shared.</li>
-                    <li><strong>Your contract is on the ledger.</strong> Every agreement about your memories — what may be shared, with whom, and when — is signed and anchored to a distributed ledger, so it can be audited and revoked, not just asserted.</li>
                     <li><strong>Different people, different abilities.</strong> An administrator can do more than a regular member — read files, run tasks, manage other people. Members get the tools they need and nothing more.</li>
                 </ul>
                 <p>
@@ -364,9 +360,10 @@
                     over — personal memories, your conversations, your family's details never leave
                     the instance they belong to. An agent can read outside sources and bring back
                     what it finds, but your data is never used by others to train or improve a model.
-                    And every exchange between agents is signed and anchored to the distributed
-                    ledger, so you can always ask what your agents have said to each other — and the
-                    record of what they agreed to is tamper-evident.
+                    And every agent-to-agent contract — what may be shared, with whom, and under what
+                    terms — is signed and anchored to a distributed ledger, so you can always ask what
+                    your agents have said to each other, and the record of what they agreed to is
+                    tamper-evident.
                 </p>
             </div>
             <div class="diagram-wrap">
@@ -397,10 +394,10 @@
                     searchable, durable, and applied every time — not just remembered vaguely.
                 </p>
                 <p>
-                    Finally, Pensive keeps a signed, ledger-anchored record of what it does — when it
-                    ran, how long it took, which tools it used — without storing the contents of your
-                    conversations. Even refused requests leave a trace, so an attempt to get in without
-                    permission is visible. The record never contains anyone's key.
+                    Finally, Pensive keeps a signed record of what it does — when it ran, how long it
+                    took, which tools it used — without storing the contents of your conversations.
+                    Even refused requests leave a trace, so an attempt to get in without permission is
+                    visible. The record never contains anyone's key.
                 </p>
                 <p>
                     <a class="text-link" href="index.html">&larr; Back to Full Aware</a>
