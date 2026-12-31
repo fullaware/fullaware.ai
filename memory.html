@@ -233,18 +233,18 @@
             </div>
             <div class="diagram-wrap">
                 <pre class="mermaid">flowchart TD
-  job["Nightly review"] --> load["Gather recent conversations<br/>(last two weeks, not yet tidied)"]
+  job["Nightly review"] --> load["Gather recent conversations (last two weeks, not yet tidied)"]
   load --> triage["Group related chats by meaning"]
   triage --> trivial["Small talk and one-word replies"]
   triage --> clusters["Related conversations"]
   triage --> solo["One-off memories — left as they are"]
   clusters -->|"largest groups first"| sum["Write a short summary of each group"]
   sum --> write["Save the summary as a memory"]
-  write --> arch["File the originals away<br/>(kept, marked as summarised — never deleted)"]
-  sum -->|"summariser unavailable"| retry["Keep the originals<br/>and try again next time"]
+  write --> arch["File the originals away (kept, marked as summarised — never deleted)"]
+  sum -->|"summariser unavailable"| retry["Keep the originals and try again next time"]
   sum -->|"nothing worth keeping"| arch2["File away without a summary"]
   trivial --> arch
-  arch --> report["Report: what was scanned,<br/>summarised and filed away"]
+  arch --> report["Report: what was scanned, summarised and filed away"]
 
   style write fill:#15803d,stroke:#14532d,color:#fff
   style arch fill:#b45309,stroke:#92400e,color:#fff
@@ -277,14 +277,14 @@
   other --> auth
 
   subgraph Pensive["Pensive"]
-    auth --> build["Gather your memories<br/>and build the prompt"]
+    auth --> build["Gather your memories and build the prompt"]
     build --> model["AI model"]
-    model <--> tools["Tools and helpers<br/>(files, web, other agents)"]
+    model <--> tools["Tools and helpers (files, web, other agents)"]
     tools --> answer["Answer"]
   end
 
   build -.-> store[("Your memory store — four kinds of memory, one place")]
-  model -.->|"after each reply"| save["Save what happened<br/>and learn new facts"]
+  model -.->|"after each reply"| save["Save what happened and learn new facts"]
   save --> gate{"Already known?"}
   gate -->|"new or changed"| store
   gate -->|"duplicate or confirmed"| store
