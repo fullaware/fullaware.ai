@@ -280,7 +280,7 @@
     tools --> answer["Answer"]
   end
 
-  build -.-> store[("Your memory store<br/>four kinds of memory,<br/>one place")]
+  build -.-> store[("Your memory store — four kinds of memory, one place")]
   model -.->|"after each reply"| save["Save what happened<br/>and learn new facts"]
   save --> gate{"Already known?"}
   gate -->|"new or changed"| store
