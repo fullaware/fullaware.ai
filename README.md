@@ -26,7 +26,6 @@ fullaware.ai/
 ├── index.html          # Main HTML
 ├── styles.css          # Styles with CSS variables
 ├── script.js           # Theme toggle, animations
-├── fullaware.png       # Logo
 ├── favicons/           # All favicon formats
 ├── CNAME               # GitHub Pages domain
 └── README.md

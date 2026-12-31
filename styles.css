@@ -217,27 +217,6 @@ button {
     }
 }
 
-.brand-logo {
-    margin-bottom: var(--spacing-lg);
-}
-
-.brand-logo img {
-    width: 140px;
-    height: 140px;
-    margin: 0 auto;
-    filter: drop-shadow(0 8px 24px rgba(0, 180, 216, 0.2));
-    animation: float 4s ease-in-out infinite;
-}
-
-[data-theme="dark"] .brand-logo img {
-    filter: drop-shadow(0 8px 32px rgba(88, 213, 247, 0.3));
-}
-
-@keyframes float {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-8px); }
-}
-
 .brand-name {
     font-family: var(--font-heading);
     font-size: clamp(2.5rem, 6vw, 4rem);
@@ -564,11 +543,6 @@ button {
 @media (max-width: 768px) {
     .hero-minimal {
         padding: var(--spacing-xl) var(--spacing-md);
-    }
-    
-    .brand-logo img {
-        width: 120px;
-        height: 120px;
     }
     
     .theme-toggle {
