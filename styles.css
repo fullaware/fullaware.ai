@@ -206,6 +206,37 @@ button {
     animation: fadeInUp 0.8s ease-out;
 }
 
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.brand-logo {
+    display: block;
+    width: clamp(280px, 60vw, 480px);
+    height: auto;
+    margin: 0 auto var(--spacing-lg);
+}
+
+.brand-logo-dark {
+    display: none;
+}
+
+[data-theme="dark"] .brand-logo-light {
+    display: none;
+}
+
+[data-theme="dark"] .brand-logo-dark {
+    display: block;
+}
+
 @keyframes fadeInUp {
     from {
         opacity: 0;
